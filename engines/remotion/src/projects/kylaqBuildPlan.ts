@@ -1,49 +1,73 @@
-// Generated from projects/2026-12-04_kylaq-build-quality-short/working/timeline.json
+// Generated from projects/2026-12-04_kylaq-build-quality-short/working (timeline.json, aroll_words.json) — v2
 import type { Clip } from "../brand/ClipShort";
 
-export const AROLL_SECONDS = 52.833;
+export const AROLL_SECONDS = 72.443;
 export const clips: (Clip & { seg: string })[] = [
  {
   "at": 0.0,
-  "dur": 0.4,
+  "dur": 2.07,
   "cropX": 540,
   "zoom": "push",
-  "seg": "hook_10of10"
+  "seg": "hook_10of10",
+  "visual": {
+   "kind": "photo",
+   "src": "kylaq-build/DSC04176.jpg",
+   "imgW": 2000,
+   "imgH": 1333,
+   "cropX": 950
+  }
  },
  {
-  "at": 0.4,
-  "dur": 2.98,
+  "at": 2.07,
+  "dur": 2.543,
   "cropX": 540,
   "zoom": "punch",
-  "seg": "hook_10of10"
- },
- {
-  "at": 3.38,
-  "dur": 1.233,
-  "cropX": 540,
-  "zoom": "none",
-  "seg": "hook_10of10"
+  "seg": "hook_10of10",
+  "visual": {
+   "kind": "photo",
+   "src": "kylaq-build/DSC04176.jpg",
+   "imgW": 2000,
+   "imgH": 1333,
+   "cropX": 950
+  }
  },
  {
   "at": 4.613,
-  "dur": 1.967,
+  "dur": 1.9,
   "cropX": 540,
   "zoom": "push",
-  "seg": "panel_gaps"
+  "seg": "panel_gaps",
+  "visual": {
+   "kind": "broll",
+   "src": "kylaq-build/broll_11_graded.mp4",
+   "start": 0.0
+  }
  },
  {
-  "at": 6.58,
-  "dur": 3.09,
-  "cropX": 540,
-  "zoom": "punch",
-  "seg": "panel_gaps"
- },
- {
-  "at": 9.67,
-  "dur": 2.877,
+  "at": 6.513,
+  "dur": 2.6,
   "cropX": 540,
   "zoom": "none",
-  "seg": "panel_gaps"
+  "seg": "panel_gaps",
+  "visual": {
+   "kind": "photo",
+   "src": "kylaq-build/DSC04173.jpg",
+   "imgW": 2000,
+   "imgH": 1333,
+   "cropX": 1100
+  }
+ },
+ {
+  "at": 9.113,
+  "dur": 3.434,
+  "cropX": 540,
+  "zoom": "push",
+  "seg": "panel_gaps",
+  "visual": {
+   "kind": "broll",
+   "src": "kylaq-build/broll_03_graded.mp4",
+   "start": 1.0
+  }
  },
  {
   "at": 12.547,
@@ -68,130 +92,241 @@ export const clips: (Clip & { seg: string })[] = [
  },
  {
   "at": 18.887,
+  "dur": 2.6,
+  "cropX": 540,
+  "zoom": "push",
+  "seg": "airbags",
+  "visual": {
+   "kind": "photo",
+   "src": "kylaq-build/DSC04171.jpg",
+   "imgW": 2000,
+   "imgH": 1333,
+   "cropX": 800
+  }
+ },
+ {
+  "at": 21.487,
+  "dur": 2.3,
+  "cropX": 540,
+  "zoom": "none",
+  "seg": "airbags",
+  "visual": {
+   "kind": "broll",
+   "src": "kylaq-build/broll_10_graded.mp4",
+   "start": 0.0
+  }
+ },
+ {
+  "at": 23.787,
+  "dur": 2.98,
+  "cropX": 540,
+  "zoom": "push",
+  "seg": "airbags",
+  "visual": {
+   "kind": "broll",
+   "src": "kylaq-build/broll_09_graded.mp4",
+   "start": 0.0
+  }
+ },
+ {
+  "at": 26.767,
   "dur": 3.066,
   "cropX": 540,
   "zoom": "push",
-  "seg": "solid_a"
+  "seg": "solid_a",
+  "visual": {
+   "kind": "broll",
+   "src": "kylaq-build/broll_07_graded.mp4",
+   "start": 0.5
+  }
  },
  {
-  "at": 21.953,
+  "at": 29.833,
   "dur": 2.81,
   "cropX": 540,
   "zoom": "push",
   "seg": "solid_b"
  },
  {
-  "at": 24.763,
+  "at": 32.643,
   "dur": 1.667,
   "cropX": 540,
   "zoom": "punch",
   "seg": "solid_b"
  },
  {
-  "at": 26.43,
+  "at": 34.31,
   "dur": 1.3,
   "cropX": 540,
-  "zoom": "none",
+  "zoom": "push",
   "seg": "slam"
  },
  {
-  "at": 27.73,
+  "at": 35.61,
   "dur": 2.033,
   "cropX": 540,
   "zoom": "push",
   "seg": "hinges"
  },
  {
-  "at": 29.763,
+  "at": 37.643,
   "dur": 1.334,
   "cropX": 540,
   "zoom": "punch",
   "seg": "hinges"
  },
  {
-  "at": 31.097,
+  "at": 38.977,
   "dur": 0.833,
   "cropX": 540,
   "zoom": "none",
   "seg": "hinges"
  },
  {
-  "at": 31.93,
-  "dur": 2.37,
+  "at": 39.81,
+  "dur": 2.07,
   "cropX": 540,
   "zoom": "push",
-  "seg": "boot"
+  "seg": "steering"
  },
  {
-  "at": 34.3,
-  "dur": 0.4,
+  "at": 41.88,
+  "dur": 0.8,
   "cropX": 540,
   "zoom": "punch",
-  "seg": "boot"
+  "seg": "steering"
  },
  {
-  "at": 34.7,
-  "dur": 2.01,
+  "at": 42.68,
+  "dur": 0.47,
+  "cropX": 540,
+  "zoom": "punch",
+  "seg": "steering"
+ },
+ {
+  "at": 43.15,
+  "dur": 2.44,
+  "cropX": 540,
+  "zoom": "punch",
+  "seg": "steering"
+ },
+ {
+  "at": 45.59,
+  "dur": 1.77,
   "cropX": 540,
   "zoom": "none",
-  "seg": "boot"
+  "seg": "steering"
  },
  {
-  "at": 36.71,
-  "dur": 1.523,
+  "at": 47.36,
+  "dur": 1.65,
   "cropX": 540,
   "zoom": "punch",
-  "seg": "boot"
+  "seg": "steering"
  },
  {
-  "at": 38.233,
-  "dur": 2.267,
-  "cropX": 540,
-  "zoom": "push",
-  "seg": "roof"
- },
- {
-  "at": 40.5,
-  "dur": 2.3,
-  "cropX": 540,
-  "zoom": "punch",
-  "seg": "roof"
- },
- {
-  "at": 42.8,
-  "dur": 2.93,
-  "cropX": 540,
-  "zoom": "push",
-  "seg": "rust"
- },
- {
-  "at": 45.73,
-  "dur": 2.97,
-  "cropX": 540,
-  "zoom": "punch",
-  "seg": "rust"
- },
- {
-  "at": 48.7,
-  "dur": 2.17,
-  "cropX": 540,
-  "zoom": "push",
-  "seg": "closer"
- },
- {
-  "at": 50.87,
-  "dur": 1.963,
+  "at": 49.01,
+  "dur": 1.817,
   "cropX": 540,
   "zoom": "none",
-  "seg": "closer"
+  "seg": "steering"
+ },
+ {
+  "at": 50.827,
+  "dur": 3.2,
+  "cropX": 540,
+  "zoom": "push",
+  "seg": "roof",
+  "visual": {
+   "kind": "broll",
+   "src": "kylaq-build/broll_08_graded.mp4",
+   "start": 0.0
+  }
+ },
+ {
+  "at": 54.027,
+  "dur": 1.366,
+  "cropX": 540,
+  "zoom": "none",
+  "seg": "roof",
+  "visual": {
+   "kind": "photo",
+   "src": "kylaq-build/DSC04180.jpg",
+   "imgW": 2000,
+   "imgH": 1333,
+   "cropX": 1100
+  }
+ },
+ {
+  "at": 55.393,
+  "dur": 1.617,
+  "cropX": 540,
+  "zoom": "push",
+  "seg": "spare"
+ },
+ {
+  "at": 57.01,
+  "dur": 1.717,
+  "cropX": 540,
+  "zoom": "punch",
+  "seg": "spare"
+ },
+ {
+  "at": 58.727,
+  "dur": 2.0,
+  "cropX": 540,
+  "zoom": "none",
+  "seg": "spare"
+ },
+ {
+  "at": 60.727,
+  "dur": 0.24,
+  "cropX": 540,
+  "zoom": "none",
+  "seg": "spare"
+ },
+ {
+  "at": 60.967,
+  "dur": 1.833,
+  "cropX": 540,
+  "zoom": "none",
+  "seg": "spare"
+ },
+ {
+  "at": 62.8,
+  "dur": 3.35,
+  "cropX": 540,
+  "zoom": "push",
+  "seg": "safety"
+ },
+ {
+  "at": 66.15,
+  "dur": 1.38,
+  "cropX": 540,
+  "zoom": "none",
+  "seg": "safety"
+ },
+ {
+  "at": 67.53,
+  "dur": 2.003,
+  "cropX": 540,
+  "zoom": "none",
+  "seg": "safety"
+ },
+ {
+  "at": 69.533,
+  "dur": 2.91,
+  "cropX": 540,
+  "zoom": "none",
+  "seg": "safety"
  }
 ];
 export const labels: { text: string; from: number; to: number; top: number; kind: "big" | "label" | "tag" }[] = [
  {
   "text": "10/10",
-  "from": 2.06,
+  "from": 2.08,
   "to": 4.613,
-  "top": 420,
+  "top": 760,
   "kind": "big"
  },
  {
@@ -205,56 +340,77 @@ export const labels: { text: string; from: number; to: number; top: number; kind
   "text": "5-star Bharat NCAP",
   "from": 13.8,
   "to": 18.887,
+  "top": 880,
+  "kind": "label"
+ },
+ {
+  "text": "6 airbags",
+  "from": 20.36,
+  "to": 26.767,
   "top": 300,
   "kind": "label"
  },
  {
   "text": "Solid build",
-  "from": 20.98,
-  "to": 26.43,
+  "from": 28.88,
+  "to": 34.31,
   "top": 300,
   "kind": "label"
  },
  {
   "text": "Thick door hinges",
-  "from": 28.42,
-  "to": 31.93,
+  "from": 36.32,
+  "to": 39.81,
   "top": 300,
   "kind": "label"
  },
  {
+  "text": "2-spoke steering",
+  "from": 43.48,
+  "to": 50.827,
+  "top": 300,
+  "kind": "label"
+ },
+ {
+  "text": "Very sporty",
+  "from": 48.26,
+  "to": 50.827,
+  "top": 440,
+  "kind": "tag"
+ },
+ {
   "text": "Laser-cut roof",
-  "from": 38.84,
-  "to": 42.8,
+  "from": 51.42,
+  "to": 55.393,
   "top": 300,
   "kind": "label"
  },
  {
   "text": "Like Audi · BMW · Mercedes",
-  "from": 40.68,
-  "to": 42.8,
+  "from": 53.24,
+  "to": 55.393,
   "top": 440,
   "kind": "tag"
  },
  {
-  "text": "No corrosion, no rust",
-  "from": 45.92,
-  "to": 48.7,
+  "text": "Spare wheel included",
+  "from": 55.16,
+  "to": 62.8,
   "top": 300,
   "kind": "label"
  },
  {
-  "text": "Company claim",
-  "from": 46.4,
-  "to": 48.7,
+  "text": "Body shell integrity",
+  "from": 65.4,
+  "to": 72.443,
+  "top": 300,
+  "kind": "label"
+ },
+ {
+  "text": "Won't fail you",
+  "from": 70.48,
+  "to": 72.443,
   "top": 440,
   "kind": "tag"
- },
- {
-  "text": "Top notch",
-  "from": 50.34,
-  "to": 52.833,
-  "top": 300,
-  "kind": "label"
  }
 ];

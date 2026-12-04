@@ -1,0 +1,142 @@
+[
+ {
+  "id": "hook_10of10",
+  "src_start": 615.89,
+  "src_end": 616.27,
+  "out_start": 0.0,
+  "out_end": 0.4
+ },
+ {
+  "id": "hook_10of10",
+  "src_start": 616.55,
+  "src_end": 619.53,
+  "out_start": 0.4,
+  "out_end": 3.38
+ },
+ {
+  "id": "hook_10of10",
+  "src_start": 619.88,
+  "src_end": 621.1,
+  "out_start": 3.38,
+  "out_end": 4.613
+ },
+ {
+  "id": "panel_gaps",
+  "src_start": 597.38,
+  "src_end": 599.32,
+  "out_start": 4.613,
+  "out_end": 6.58
+ },
+ {
+  "id": "panel_gaps",
+  "src_start": 599.57,
+  "src_end": 605.52,
+  "out_start": 6.58,
+  "out_end": 12.547
+ },
+ {
+  "id": "ncap",
+  "src_start": 112.04,
+  "src_end": 118.38,
+  "out_start": 12.547,
+  "out_end": 18.887
+ },
+ {
+  "id": "solid_a",
+  "src_start": 303.02,
+  "src_end": 306.06,
+  "out_start": 18.887,
+  "out_end": 21.953
+ },
+ {
+  "id": "solid_b",
+  "src_start": 308.76,
+  "src_end": 311.57,
+  "out_start": 21.953,
+  "out_end": 24.763
+ },
+ {
+  "id": "solid_b",
+  "src_start": 312.03,
+  "src_end": 313.69,
+  "out_start": 24.763,
+  "out_end": 26.43
+ },
+ {
+  "id": "slam",
+  "src_start": 389.3,
+  "src_end": 390.6,
+  "out_start": 26.43,
+  "out_end": 27.73
+ },
+ {
+  "id": "hinges",
+  "src_start": 327.91,
+  "src_end": 329.94,
+  "out_start": 27.73,
+  "out_end": 29.763
+ },
+ {
+  "id": "hinges",
+  "src_start": 330.94,
+  "src_end": 332.25,
+  "out_start": 29.763,
+  "out_end": 31.097
+ },
+ {
+  "id": "hinges",
+  "src_start": 332.46,
+  "src_end": 333.27,
+  "out_start": 31.097,
+  "out_end": 31.93
+ },
+ {
+  "id": "boot",
+  "src_start": 374.99,
+  "src_end": 377.36,
+  "out_start": 31.93,
+  "out_end": 34.3
+ },
+ {
+  "id": "boot",
+  "src_start": 380.08,
+  "src_end": 380.48,
+  "out_start": 34.3,
+  "out_end": 34.7
+ },
+ {
+  "id": "boot",
+  "src_start": 381.1,
+  "src_end": 384.63,
+  "out_start": 34.7,
+  "out_end": 38.233
+ },
+ {
+  "id": "roof",
+  "src_start": 569.53,
+  "src_end": 571.79,
+  "out_start": 38.233,
+  "out_end": 40.5
+ },
+ {
+  "id": "roof",
+  "src_start": 575.13,
+  "src_end": 577.42,
+  "out_start": 40.5,
+  "out_end": 42.8
+ },
+ {
+  "id": "rust",
+  "src_start": 626.62,
+  "src_end": 632.5,
+  "out_start": 42.8,
+  "out_end": 48.7
+ },
+ {
+  "id": "closer",
+  "src_start": 1302.1,
+  "src_end": 1306.22,
+  "out_start": 48.7,
+  "out_end": 52.833
+ }
+]

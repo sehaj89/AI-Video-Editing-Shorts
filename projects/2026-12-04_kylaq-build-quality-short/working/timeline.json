@@ -1,6 +1,7 @@
 [
  {
   "id": "hook_10of10",
+  "visual": "photo",
   "src_start": 615.89,
   "src_end": 616.27,
   "out_start": 0.0,
@@ -8,6 +9,7 @@
  },
  {
   "id": "hook_10of10",
+  "visual": "photo",
   "src_start": 616.55,
   "src_end": 619.53,
   "out_start": 0.4,
@@ -15,6 +17,7 @@
  },
  {
   "id": "hook_10of10",
+  "visual": "photo",
   "src_start": 619.88,
   "src_end": 621.1,
   "out_start": 3.38,
@@ -22,6 +25,7 @@
  },
  {
   "id": "panel_gaps",
+  "visual": "broll",
   "src_start": 597.38,
   "src_end": 599.32,
   "out_start": 4.613,
@@ -29,6 +33,7 @@
  },
  {
   "id": "panel_gaps",
+  "visual": "broll",
   "src_start": 599.57,
   "src_end": 605.52,
   "out_start": 6.58,
@@ -36,107 +41,194 @@
  },
  {
   "id": "ncap",
+  "visual": "aroll",
   "src_start": 112.04,
   "src_end": 118.38,
   "out_start": 12.547,
   "out_end": 18.887
  },
  {
+  "id": "airbags",
+  "visual": "photo",
+  "src_start": 289.39,
+  "src_end": 292.47,
+  "out_start": 18.887,
+  "out_end": 21.967
+ },
+ {
+  "id": "airbags",
+  "visual": "photo",
+  "src_start": 296.82,
+  "src_end": 301.62,
+  "out_start": 21.967,
+  "out_end": 26.767
+ },
+ {
   "id": "solid_a",
+  "visual": "broll",
   "src_start": 303.02,
   "src_end": 306.06,
-  "out_start": 18.887,
-  "out_end": 21.953
+  "out_start": 26.767,
+  "out_end": 29.833
  },
  {
   "id": "solid_b",
+  "visual": "aroll",
   "src_start": 308.76,
   "src_end": 311.57,
-  "out_start": 21.953,
-  "out_end": 24.763
+  "out_start": 29.833,
+  "out_end": 32.643
  },
  {
   "id": "solid_b",
+  "visual": "aroll",
   "src_start": 312.03,
   "src_end": 313.69,
-  "out_start": 24.763,
-  "out_end": 26.43
+  "out_start": 32.643,
+  "out_end": 34.31
  },
  {
   "id": "slam",
+  "visual": "aroll",
   "src_start": 389.3,
   "src_end": 390.6,
-  "out_start": 26.43,
-  "out_end": 27.73
+  "out_start": 34.31,
+  "out_end": 35.61
  },
  {
   "id": "hinges",
+  "visual": "aroll",
   "src_start": 327.91,
   "src_end": 329.94,
-  "out_start": 27.73,
-  "out_end": 29.763
+  "out_start": 35.61,
+  "out_end": 37.643
  },
  {
   "id": "hinges",
+  "visual": "aroll",
   "src_start": 330.94,
   "src_end": 332.25,
-  "out_start": 29.763,
-  "out_end": 31.097
+  "out_start": 37.643,
+  "out_end": 38.977
  },
  {
   "id": "hinges",
+  "visual": "aroll",
   "src_start": 332.46,
   "src_end": 333.27,
-  "out_start": 31.097,
-  "out_end": 31.93
+  "out_start": 38.977,
+  "out_end": 39.81
  },
  {
-  "id": "boot",
-  "src_start": 374.99,
-  "src_end": 377.36,
-  "out_start": 31.93,
-  "out_end": 34.3
+  "id": "steering",
+  "visual": "aroll",
+  "src_start": 864.83,
+  "src_end": 866.9,
+  "out_start": 39.81,
+  "out_end": 41.88
  },
  {
-  "id": "boot",
-  "src_start": 380.08,
-  "src_end": 380.48,
-  "out_start": 34.3,
-  "out_end": 34.7
+  "id": "steering",
+  "visual": "aroll",
+  "src_start": 867.5,
+  "src_end": 868.3,
+  "out_start": 41.88,
+  "out_end": 42.68
  },
  {
-  "id": "boot",
-  "src_start": 381.1,
-  "src_end": 384.63,
-  "out_start": 34.7,
-  "out_end": 38.233
+  "id": "steering",
+  "visual": "aroll",
+  "src_start": 868.52,
+  "src_end": 868.99,
+  "out_start": 42.68,
+  "out_end": 43.15
+ },
+ {
+  "id": "steering",
+  "visual": "aroll",
+  "src_start": 869.2,
+  "src_end": 871.64,
+  "out_start": 43.15,
+  "out_end": 45.59
+ },
+ {
+  "id": "steering",
+  "visual": "aroll",
+  "src_start": 871.95,
+  "src_end": 873.72,
+  "out_start": 45.59,
+  "out_end": 47.36
+ },
+ {
+  "id": "steering",
+  "visual": "aroll",
+  "src_start": 873.72,
+  "src_end": 877.17,
+  "out_start": 47.36,
+  "out_end": 50.827
  },
  {
   "id": "roof",
+  "visual": "broll",
   "src_start": 569.53,
   "src_end": 571.79,
-  "out_start": 38.233,
-  "out_end": 40.5
+  "out_start": 50.827,
+  "out_end": 53.093
  },
  {
   "id": "roof",
+  "visual": "broll",
   "src_start": 575.13,
   "src_end": 577.42,
-  "out_start": 40.5,
-  "out_end": 42.8
+  "out_start": 53.093,
+  "out_end": 55.393
  },
  {
-  "id": "rust",
-  "src_start": 626.62,
-  "src_end": 632.5,
-  "out_start": 42.8,
-  "out_end": 48.7
+  "id": "spare",
+  "visual": "aroll",
+  "src_start": 682.58,
+  "src_end": 685.9,
+  "out_start": 55.393,
+  "out_end": 58.727
  },
  {
-  "id": "closer",
-  "src_start": 1302.1,
-  "src_end": 1306.22,
-  "out_start": 48.7,
-  "out_end": 52.833
+  "id": "spare",
+  "visual": "aroll",
+  "src_start": 663.75,
+  "src_end": 665.74,
+  "out_start": 58.727,
+  "out_end": 60.727
+ },
+ {
+  "id": "spare",
+  "visual": "aroll",
+  "src_start": 666.07,
+  "src_end": 666.31,
+  "out_start": 60.727,
+  "out_end": 60.967
+ },
+ {
+  "id": "spare",
+  "visual": "aroll",
+  "src_start": 666.54,
+  "src_end": 668.35,
+  "out_start": 60.967,
+  "out_end": 62.8
+ },
+ {
+  "id": "safety",
+  "visual": "aroll",
+  "src_start": 1337.61,
+  "src_end": 1344.32,
+  "out_start": 62.8,
+  "out_end": 69.533
+ },
+ {
+  "id": "safety",
+  "visual": "aroll",
+  "src_start": 1348.44,
+  "src_end": 1351.35,
+  "out_start": 69.533,
+  "out_end": 72.443
  }
 ]

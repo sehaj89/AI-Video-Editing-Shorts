@@ -23,3 +23,6 @@ projects/*/working/*.log
 projects/*/render/
 projects/*/media/_pages/
 projects/*/media/kylaq_thumbs/
+
+# camera-original B-roll is too big for GitHub; graded copies are kept instead
+projects/*/media/broll_raw/

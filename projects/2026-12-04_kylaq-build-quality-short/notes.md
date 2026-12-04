@@ -2,7 +2,25 @@
 
 ## Output
 
-- **Final:** `exports/2026-12-04_kylaq-build-quality_shorts_v1.mp4` (55.9 s, 1080×1920, 30 fps, -14.0 LUFS, peak -1.5 dBFS)
+- **Final (v2):** `exports/2026-12-04_kylaq-build-quality_shorts_v2.mp4` (75.5 s, 1080×1920, 30 fps, -14.0 LUFS, peak -1.5 dBFS)
+- v1: `exports/2026-12-04_kylaq-build-quality_shorts_v1.mp4` (55.9 s, first version)
+
+## v2 changes (creator feedback, 2026-12-04)
+
+- Music: back to the quiet "Ambient Voyager" (Zeropage, CC BY 3.0), 21 dB under voice + 4 dB ducking.
+- "5-star Bharat NCAP" label moved to the middle of the frame (y 880), off the face; 10/10 stamp moved to chest height.
+- Boot slam line removed.
+- Creator photos (`media/photos/`) used where the footage shook (measured with phase correlation: panel gaps, airbags,
+  roof had 2–4 px/frame motion): hook = DSC04176, panel gaps = DSC04173, airbags = DSC04171, roof = DSC04180.
+  Door/slam/hinge shots kept (they show the thing) but stabilised with vidstab.
+- Creator B-roll (11 clips, Drive folder, flat log profile, 1080p): graded to match the photos
+  (`media/broll_grade.txt`: levels 0.14–0.68, gamma 0.85, sat ×2.2, contrast 1.08, slight cool), letterboxed on
+  off-white per the brand kit (no upscaling). Used for panel gaps, airbags, "loha solid" and roof.
+- New lines: 6 airbags (4:49), steering "I love the steering… two-spoke… very sporty" (14:25), spare wheel "spare wheel
+  milna ab bahut badi cheez… for 2026 it's a privilege" (11:22, 11:03), and the new closer "kya cheez aapko fail nahi
+  karegi… body shell integrity… This won't fail you, no matter what" (22:17).
+- Dropped for length: boot slam, rust/corrosion claim, old "top notch" closer.
+- Note: v2 is 75 s (brand kit allows 1–2 min explainers); YouTube Shorts accepts up to 3 min.
 
 ## Running order (non-sequential; source time → line)
 
@@ -42,4 +60,5 @@ engine underguard, hard plastics, interior scratch, voice assistant.
 
 ## Credit for the description
 
-Music: "Upbeat Corporate" by Soundrider/Dope, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+v2: Music: "Ambient Voyager" by Zeropage, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+(v1 used "Upbeat Corporate" by Soundrider/Dope, CC BY 3.0.)

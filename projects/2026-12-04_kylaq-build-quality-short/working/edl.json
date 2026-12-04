@@ -20,7 +20,8 @@
      621.1
     ]
    ],
-   "cropX": 2380
+   "cropX": 2380,
+   "visual": "photo"
   },
   {
    "id": "panel_gaps",
@@ -37,7 +38,8 @@
      605.52
     ]
    ],
-   "cropX": 2110
+   "cropX": 2110,
+   "visual": "broll"
   },
   {
    "id": "ncap",
@@ -50,7 +52,24 @@
      118.38
     ]
    ],
-   "cropX": 1764
+   "cropX": 1764,
+   "visual": "aroll"
+  },
+  {
+   "id": "airbags",
+   "cropX": 1920,
+   "visual": "photo",
+   "keep": [
+    [
+     289.39,
+     292.47
+    ],
+    [
+     296.82,
+     301.62
+    ]
+   ],
+   "note": "Skoda Kylaq mein aapko 6 airbags mil jaayenge \u2026 And 6 airbags hona I think is a must in the car as of 2026"
   },
   {
    "id": "solid_a",
@@ -63,7 +82,8 @@
      306.06
     ]
    ],
-   "cropX": 1730
+   "cropX": 1730,
+   "visual": "broll"
   },
   {
    "id": "solid_b",
@@ -80,7 +100,9 @@
      313.69
     ]
    ],
-   "cropX": 2100
+   "cropX": 2100,
+   "visual": "aroll",
+   "stabilize": true
   },
   {
    "id": "slam",
@@ -93,7 +115,9 @@
      390.6
     ]
    ],
-   "cropX": 1920
+   "cropX": 1920,
+   "visual": "aroll",
+   "stabilize": true
   },
   {
    "id": "hinges",
@@ -114,28 +138,41 @@
      333.27
     ]
    ],
-   "cropX": 1750
+   "cropX": 1750,
+   "visual": "aroll",
+   "stabilize": true
   },
   {
-   "id": "boot",
-   "start": 374.99,
-   "end": 384.63,
-   "note": "even agar aap iska boot khologe [boot slam] you hear that sound, it's really solid",
+   "id": "steering",
+   "cropX": 1920,
+   "visual": "aroll",
    "keep": [
     [
-     374.99,
-     377.36
+     864.83,
+     866.9
     ],
     [
-     380.08,
-     380.48
+     867.5,
+     868.3
     ],
     [
-     381.1,
-     384.63
+     868.52,
+     868.99
+    ],
+    [
+     869.2,
+     871.64
+    ],
+    [
+     871.95,
+     873.72
+    ],
+    [
+     873.72,
+     877.17
     ]
    ],
-   "cropX": 1920
+   "note": "I love the steering of this car \u2026 and I don't think ki two spokes steering aur koi companiyan bana rahi hain \u2026 I think this is very sporty and really, really beautiful"
   },
   {
    "id": "roof",
@@ -152,33 +189,48 @@
      577.42
     ]
    ],
-   "cropX": 1850
+   "cropX": 1850,
+   "visual": "broll"
   },
   {
-   "id": "rust",
-   "start": 626.5,
-   "end": 632.13,
-   "note": "company claim karti hai ki this car will not give you any corrosion or rusting whatsoever",
+   "id": "spare",
+   "cropX": 1920,
+   "visual": "aroll",
    "keep": [
     [
-     626.62,
-     632.5
+     682.58,
+     685.9
+    ],
+    [
+     663.75,
+     665.74
+    ],
+    [
+     666.07,
+     666.31
+    ],
+    [
+     666.54,
+     668.35
     ]
    ],
-   "cropX": 2100
+   "note": "aur spare wheel milna ab bahut badi cheez lagti hai \u2026 I think for 2026 it is a privilege to be honest"
   },
   {
-   "id": "closer",
-   "start": 1301.22,
-   "end": 1306.22,
-   "note": "that Skoda and Volkswagen will give you top notch quality, top notch car",
+   "id": "safety",
+   "cropX": 1800,
+   "visual": "aroll",
    "keep": [
     [
-     1302.1,
-     1306.22
+     1337.61,
+     1344.32
+    ],
+    [
+     1348.44,
+     1351.35
     ]
    ],
-   "cropX": 1800
+   "note": "But kya cheez aapko fail nahi karegi? Wo hai iski body shell integrity aur iski jo actual build quality hai \u2026 This won't fail you, no matter what"
   }
  ]
 }

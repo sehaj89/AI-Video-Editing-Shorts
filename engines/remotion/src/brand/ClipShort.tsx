@@ -1,10 +1,10 @@
 import type { Caption } from "@remotion/captions";
 import { Audio, Video } from "@remotion/media";
 import React from "react";
-import { AbsoluteFill, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { BrandCaptions } from "./BrandCaptions";
 import { FactLabel } from "./Graphics";
-import { motion } from "./tokens";
+import { colors, motion } from "./tokens";
 
 // Reusable "clips from one long video" vertical Short (brand kit: Paper & Proof).
 // The cut A-roll is pre-rendered (all clips joined, voice levelled), so clip i plays
@@ -16,6 +16,12 @@ export type Clip = {
   cropX: number; // horizontal centre of the 9:16 crop, in source pixels (source width = srcW)
   zoom?: "none" | "push" | "punch"; // brand: push 1.00->1.06, punch 1.15x
   label?: { text: string; at: number; top?: number }; // fact label, `at` seconds into the clip
+  // Optional picture that replaces the A-roll picture (A-roll audio keeps playing):
+  // - "broll": landscape clip letterboxed on off-white (brand kit section 7), slow push inside the frame
+  // - "photo": still, full-bleed 9:16 crop with a slow push (Ken Burns)
+  visual?:
+    | { kind: "broll"; src: string; start?: number; centerY?: number }
+    | { kind: "photo"; src: string; imgW: number; imgH: number; cropX: number };
 };
 
 type Props = {
@@ -31,9 +37,41 @@ type Props = {
   overlays?: React.ReactNode; // labels, titles etc. on the output timeline, above video, below captions
 };
 
+const BrollView: React.FC<{ v: { src: string; start?: number; centerY?: number }; dur: number; zoom?: Clip["zoom"] }> = ({ v, dur, zoom }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const z = zoom === "punch" ? 1.08 : interpolate(frame, [0, dur * fps], [1, 1.06], { extrapolateRight: "clamp" });
+  const h = 608;
+  const cy = v.centerY ?? 900;
+  return (
+    <AbsoluteFill style={{ background: colors.offWhite }}>
+      <div style={{ position: "absolute", left: 0, top: cy - h / 2, width: 1080, height: h, overflow: "hidden" }}>
+        <Video src={staticFile(v.src)} trimBefore={Math.round((v.start ?? 0) * fps)} muted style={{ width: 1080, height: h, scale: String(z) }} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const PhotoView: React.FC<{ v: { src: string; imgW: number; imgH: number; cropX: number }; dur: number; zoom?: Clip["zoom"] }> = ({ v, dur, zoom }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const s = 1920 / v.imgH;
+  const w = v.imgW * s;
+  const left = Math.min(0, Math.max(1080 - w, -(v.cropX * s - 540)));
+  const base = interpolate(frame, [0, dur * fps], [1, 1.08], { extrapolateRight: "clamp" });
+  const z = zoom === "punch" ? base * motion.punchIn : base;
+  return (
+    <AbsoluteFill style={{ background: "#000", overflow: "hidden" }}>
+      <Img src={staticFile(v.src)} style={{ position: "absolute", height: 1920, width: w, left, top: 0, maxWidth: "none", scale: String(Math.min(z, motion.maxScale)), transformOrigin: "50% 45%" }} />
+    </AbsoluteFill>
+  );
+};
+
 const ClipView: React.FC<{ clip: Clip; aroll: string; srcW: number; srcH: number }> = ({ clip, aroll, srcW, srcH }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  if (clip.visual?.kind === "broll") return <BrollView v={clip.visual} dur={clip.dur} zoom={clip.zoom} />;
+  if (clip.visual?.kind === "photo") return <PhotoView v={clip.visual} dur={clip.dur} zoom={clip.zoom} />;
   const s = 1920 / srcH; // fill the frame height
   const w = srcW * s;
   const left = Math.min(0, Math.max(1080 - w, -(clip.cropX * s - 540)));
