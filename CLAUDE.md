@@ -36,13 +36,18 @@ This folder is my video editing workspace. Use this file to know where everythin
 
 ## My editing style
 
-**Style reference:** `references/style-guide/STYLE_GUIDE.md` (full breakdown) and `references/style-guide/biturbo_mahindra-tuned_reference.mp4`. Read the guide before editing any Short.
+**Style references** (read both guides before editing any Short):
+1. `references/style-guide/STYLE_GUIDE.md`: car explainer (`biturbo_mahindra-tuned_reference.mp4`). Source of the graphics look: paper background, cutouts, red labels.
+2. `references/style-guide/STYLE_GUIDE_2_arctic.md`: science storyteller (`refreeze-arctic_reference.mp4`). Source of real B-roll, letterboxed clips, highlighted research screenshots, word-by-word captions.
+
+Where the two differ (hook, captions, outro), the lines below say which wins. If a line doesn't say, ask me.
 
 - **Platforms & formats:** vertical Shorts/Reels, 1080x1920 (9:16), 30 fps, H.264 + AAC. Explainers of about 1–2 minutes.
 - **Hook:** first 3–5 s is a graphic, not my face: products on the paper background + one huge red keyword.
 - **Pacing:** tight jump cuts, no pauses or restarts; a visual change every 2–3 s. Alternate normal and ~115% punch-in between jump cuts.
 - **Look:** talking head in natural light; graphics on a flat paper background **#D3D1C9**.
 - **Text:** no full subtitles. Keywords, specs and numbers only, white condensed bold caps on a red bar **#B61E0D**; secondary notes on a yellow pill.
+- **B-roll & proof (from style 2):** real footage and drone shots; landscape clips letterboxed on off-white **#FCFCF7** instead of cropped; simple maps with an animated line; screenshots of sources (articles, papers, spec sheets) as a white card on beige **#EBE7DD** with the key line highlighted; small source credit top-left.
 - **Graphics:** transparent-background cutouts, built up one at a time in sync with the voice; red X for "not this", dashed circle for emphasis, huge faded word behind an object.
 - **Overlays:** product cutout + red label over my chest while I talk about it; split screen (B-roll top, me bottom) for longer sections about another product.
 - **Transitions:** mostly hard cuts; motion-blur whip at section changes; small pop/whoosh SFX on graphics.
