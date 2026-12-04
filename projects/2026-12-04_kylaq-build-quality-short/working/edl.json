@@ -1,0 +1,184 @@
+{
+ "source": "raw-videos/SkodaKylaqBuildQuality.mp4",
+ "segments": [
+  {
+   "id": "hook_10of10",
+   "start": 615.89,
+   "end": 621.1,
+   "note": "this car is scoring 10 out of 10, no doubt about it",
+   "keep": [
+    [
+     615.89,
+     616.27
+    ],
+    [
+     616.55,
+     619.53
+    ],
+    [
+     619.88,
+     621.1
+    ]
+   ],
+   "cropX": 2380
+  },
+  {
+   "id": "panel_gaps",
+   "start": 597.18,
+   "end": 605.52,
+   "note": "Skoda and Volkswagen apne panel gaps bahut dhyaan se rakhti hain, and bahut patli hai",
+   "keep": [
+    [
+     597.38,
+     599.32
+    ],
+    [
+     599.57,
+     605.52
+    ]
+   ],
+   "cropX": 2110
+  },
+  {
+   "id": "ncap",
+   "start": 111.76,
+   "end": 118.38,
+   "note": "Bharat NCAP mein ye 5 out of 5 star toh la hi chuki hai, but the body shell integrity of this car is also top notch",
+   "keep": [
+    [
+     112.04,
+     118.38
+    ]
+   ],
+   "cropX": 1764
+  },
+  {
+   "id": "solid_a",
+   "start": 303.02,
+   "end": 306.06,
+   "note": "Loha toh is gaadi mein bahut hi solid hai",
+   "keep": [
+    [
+     303.02,
+     306.06
+    ]
+   ],
+   "cropX": 1730
+  },
+  {
+   "id": "solid_b",
+   "start": 308.76,
+   "end": 313.69,
+   "note": "jab aap is gaadi ka darwaza khologe aur band karoge",
+   "keep": [
+    [
+     308.76,
+     311.57
+    ],
+    [
+     312.03,
+     313.69
+    ]
+   ],
+   "cropX": 2100
+  },
+  {
+   "id": "slam",
+   "start": 389.3,
+   "end": 390.6,
+   "note": "[door slam]",
+   "keep": [
+    [
+     389.3,
+     390.6
+    ]
+   ],
+   "cropX": 1920
+  },
+  {
+   "id": "hinges",
+   "start": 327.91,
+   "end": 333.27,
+   "note": "jo door hinges hain, they are really thick",
+   "keep": [
+    [
+     327.91,
+     329.94
+    ],
+    [
+     330.94,
+     332.25
+    ],
+    [
+     332.46,
+     333.27
+    ]
+   ],
+   "cropX": 1750
+  },
+  {
+   "id": "boot",
+   "start": 374.99,
+   "end": 384.63,
+   "note": "even agar aap iska boot khologe [boot slam] you hear that sound, it's really solid",
+   "keep": [
+    [
+     374.99,
+     377.36
+    ],
+    [
+     380.08,
+     380.48
+    ],
+    [
+     381.1,
+     384.63
+    ]
+   ],
+   "cropX": 1920
+  },
+  {
+   "id": "roof",
+   "start": 568.57,
+   "end": 577.29,
+   "note": "this is a laser cut roof guys ... jo ki Audi, BMW, Mercedes banayengi",
+   "keep": [
+    [
+     569.53,
+     571.79
+    ],
+    [
+     575.13,
+     577.42
+    ]
+   ],
+   "cropX": 1850
+  },
+  {
+   "id": "rust",
+   "start": 626.5,
+   "end": 632.13,
+   "note": "company claim karti hai ki this car will not give you any corrosion or rusting whatsoever",
+   "keep": [
+    [
+     626.62,
+     632.5
+    ]
+   ],
+   "cropX": 2100
+  },
+  {
+   "id": "closer",
+   "start": 1301.22,
+   "end": 1306.22,
+   "note": "that Skoda and Volkswagen will give you top notch quality, top notch car",
+   "keep": [
+    [
+     1302.1,
+     1306.22
+    ]
+   ],
+   "cropX": 1800
+  }
+ ]
+}
