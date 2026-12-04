@@ -1,6 +1,20 @@
 # assets/sfx
 
-Sound effects: whooshes, pops, clicks, risers, hits, ambience.
+Sound effects, all downloaded from **Epidemic Sound** (my subscription).
 
-- Name by type: `whoosh_short_01.wav`, `pop_subtle.wav`.
-- Group into sub-folders (`transitions/`, `ui/`, `ambience/`) as the library grows.
+Sort them into sub-folders and name them by type: `pops/pop_soft_01.wav`, `whooshes/whoosh_fast_01.wav`.
+
+## Starter pack for my Shorts style
+
+Search for these on Epidemic Sound (Sound Effects tab) to match `references/style-guide/STYLE_GUIDE.md`:
+
+| Folder | Used for | Search for |
+|---|---|---|
+| `pops/` | Cutouts and red labels popping in | "pop", "UI pop", "bubble pop" (short, soft) |
+| `whooshes/` | Motion-blur whip at section changes | "whoosh fast", "swish", "transition whoosh" |
+| `clicks/` | Numbers/specs appearing, yellow tags | "UI click", "tick", "mouse click" |
+| `swipes/` | Red X and dashed circle drawing on | "marker scribble", "pen swipe", "scratch" |
+| `impacts/` | Big red hook word (first 5 s) | "impact hit", "cinematic boom" (short) |
+| `risers/` | Building up to a reveal | "riser short", "tension rise" |
+| `cars/` | Car-specific moments | "turbo whistle", "engine rev", "blow off valve", "exhaust pop" |
+| `cta/` | Subscribe screen | "notification ding", "bell", "click" |

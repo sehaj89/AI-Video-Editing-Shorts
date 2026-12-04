@@ -10,8 +10,8 @@ This folder is my video editing workspace. Use this file to know where everythin
 | `references/` | Scripts, shot lists, briefs, edits to match | Follow closely for the relevant project. |
 | `inspirations/` | Mood boards and styles I like | Loose creative guidance, not strict rules. |
 | `brand-kit/` | Logos, colours, fonts, caption/title styles, brand guide | Every video must stay on-brand. Check here first. |
-| `assets/music/` | Background music | Check licences before using. |
-| `assets/sfx/` | Sound effects | |
+| `assets/music/` | Background music (from Epidemic Sound) | Log each track in `LICENSES.md`. |
+| `assets/sfx/` | Sound effects (from Epidemic Sound) | |
 | `assets/images/` | Overlays, graphics, stills | |
 | `assets/fonts/` | Font files | |
 | `skills/` | Saved, repeatable editing workflows | Use a matching skill if one exists before improvising. |
@@ -47,5 +47,6 @@ This folder is my video editing workspace. Use this file to know where everythin
 - **Overlays:** product cutout + red label over my chest while I talk about it; split screen (B-roll top, me bottom) for longer sections about another product.
 - **Transitions:** mostly hard cuts; motion-blur whip at section changes; small pop/whoosh SFX on graphics.
 - **Audio:** voice first, normalised to -14 to -16 LUFS; any music far below the voice.
+- **Music & SFX source:** **Epidemic Sound only** (my subscription). Use tracks and effects from `assets/music/` and `assets/sfx/`; if what a video needs isn't there, give me a short list of what to search for on Epidemic Sound. Don't use music or SFX from other sources.
 - **Outro:** 3 s subscribe CTA (channel page + subscribe/like/bell pop-up). No intro bumper.
 - **Thumbnails:** not set yet.
