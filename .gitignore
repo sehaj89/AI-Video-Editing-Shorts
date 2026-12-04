@@ -8,3 +8,18 @@ references/watch/*/pairs/
 node_modules/
 engines/*/out/
 engines/hyperframes/.hyperframes/
+
+# raw footage is too big for GitHub (100 MB file limit); keep originals in Drive
+raw-videos/*
+!raw-videos/README.md
+
+# project working files that are big or rebuildable (keep the small JSON/TXT edit decisions)
+projects/*/working/*.mov
+projects/*/working/*.wav
+projects/*/working/*.mp4
+projects/*/working/pieces/
+projects/*/working/contact.jpg
+projects/*/working/*.log
+projects/*/render/
+projects/*/media/_pages/
+projects/*/media/kylaq_thumbs/

@@ -21,6 +21,7 @@ import argparse
 import json
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date
@@ -31,10 +32,18 @@ ROOT = Path(__file__).resolve().parent.parent
 UA = "ai-video-editing-workspace/1.0"
 
 
-def fetch_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+def fetch_json(url, tries=3):
+    import time
+    for i in range(tries):
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and i < tries - 1:
+                time.sleep(5 * (i + 1))  # Openverse rate limit: wait and retry
+                continue
+            sys.exit(f"Openverse error {e.code}: {e.reason}. Try again in a minute.")
 
 
 def secs(ms):
@@ -76,6 +85,7 @@ def get(a):
     if r["license"] in ("by-nc", "by-nd", "by-nc-sa", "by-nc-nd", "sampling+", "nc-sampling+"):
         sys.exit(f"Refusing: licence {r['license']} does not allow commercial use and editing.")
     ext = (r.get("filetype") or "mp3").lower()
+    ext = {"mp32": "mp3", "mpeg": "mp3"}.get(ext, ext)  # Jamendo reports "mp32" for its MP3 stream
     name = safe(a.name or r["title"])
     if a.kind == "music":
         out_dir = ROOT / "assets" / "music"

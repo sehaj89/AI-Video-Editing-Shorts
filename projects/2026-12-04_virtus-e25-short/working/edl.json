@@ -1,0 +1,153 @@
+{
+ "source": "raw-videos/Virtus-e25.mp4",
+ "segments": [
+  {
+   "id": "hook_vw",
+   "start": 10.05,
+   "end": 11.32,
+   "note": "Volkswagen ne",
+   "keep": [
+    [
+     10.74,
+     11.34
+    ]
+   ]
+  },
+  {
+   "id": "hook_facelift",
+   "start": 17.4,
+   "end": 22.66,
+   "note": "unki jo new Virtus facelift hai, it will be E25 material compliant",
+   "keep": [
+    [
+     17.25,
+     19.91
+    ],
+    [
+     20.2,
+     22.66
+    ]
+   ]
+  },
+  {
+   "id": "kylaq",
+   "start": 1.3,
+   "end": 4.48,
+   "note": "maine Skoda ki Kylaq purchase kari hai, last week",
+   "keep": [
+    [
+     1.23,
+     4.56
+    ]
+   ]
+  },
+  {
+   "id": "question",
+   "start": 31.62,
+   "end": 39.98,
+   "note": "agar mere jaise aur kaafi logon ne abhi Skoda ya Volkswagen ki gaadiyan li hogi, unka kya",
+   "keep": [
+    [
+     31.52,
+     40.11
+    ]
+   ]
+  },
+  {
+   "id": "e20",
+   "start": 40.0,
+   "end": 44.46,
+   "note": "because officially those cars are E20 compliant",
+   "keep": [
+    [
+     40.14,
+     41.77
+    ],
+    [
+     42.54,
+     44.46
+    ]
+   ]
+  },
+  {
+   "id": "fear",
+   "start": 45.4,
+   "end": 50.5,
+   "note": "thoda sa darr ho sakta hai humare mann mein, ki yaar humne koi galti to nahi kar di",
+   "keep": [
+    [
+     45.32,
+     46.18
+    ],
+    [
+     46.7,
+     48.7
+    ],
+    [
+     49.08,
+     50.5
+    ]
+   ]
+  },
+  {
+   "id": "material",
+   "start": 79.1,
+   "end": 86.5,
+   "note": "material compliant ka yeh matlab hai ki mechanically and tuning wise they have not altered anything in the engine",
+   "keep": [
+    [
+     79.13,
+     86.58
+    ]
+   ]
+  },
+  {
+   "id": "tsi",
+   "start": 87.85,
+   "end": 94.58,
+   "note": "jo unki 1.0 and 1.5 TSI engine hai, performance and fuel efficiency wise they are exactly the same",
+   "keep": [
+    [
+     87.85,
+     94.68
+    ]
+   ]
+  },
+  {
+   "id": "parts",
+   "start": 94.58,
+   "end": 102.3,
+   "note": "changes jo hai unki sirf engine ke materials mein hui hai, for example fuel injector, hoses, pumps",
+   "keep": [
+    [
+     94.68,
+     94.92
+    ],
+    [
+     95.33,
+     96.75
+    ],
+    [
+     97.07,
+     100.79
+    ],
+    [
+     101.04,
+     102.3
+    ]
+   ]
+  },
+  {
+   "id": "relax",
+   "start": 252.36,
+   "end": 257.78,
+   "note": "so there's no need to worry about anything, just keep in mind regular maintenance interval",
+   "keep": [
+    [
+     252.5,
+     257.78
+    ]
+   ]
+  }
+ ]
+}
