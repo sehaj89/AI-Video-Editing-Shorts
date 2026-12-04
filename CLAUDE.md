@@ -36,14 +36,16 @@ This folder is my video editing workspace. Use this file to know where everythin
 
 ## My editing style
 
-_Fill these in or tell Claude your preferences, and they'll be recorded here._
+**Style reference:** `references/style-guide/STYLE_GUIDE.md` (full breakdown) and `references/style-guide/biturbo_mahindra-tuned_reference.mp4`. Read the guide before editing any Short.
 
-- **Platforms & formats:** e.g. YouTube 16:9 1080p/4K, Shorts/Reels/TikTok 9:16 1080x1920
-- **Pacing:** e.g. fast cuts, remove silences and filler words ("um", "uh"), no dead air
-- **Captions:** e.g. always on, burned in, word-by-word highlight, brand font, centred lower third
-- **Music:** e.g. background at about -20 to -25 dB under voice, ducked when talking
-- **Audio:** e.g. normalise voice to -14 LUFS (YouTube) / -16 LUFS, light noise reduction
-- **Colour & look:** e.g. warm, high contrast, use brand colours for titles
-- **Transitions & effects:** e.g. mostly hard cuts, subtle zooms, whoosh SFX on transitions
-- **Intro/outro:** e.g. hook in the first 3 seconds, logo bumper at the end, CTA
-- **Thumbnails:** e.g. bold 3-word text, face close-up, brand colours
+- **Platforms & formats:** vertical Shorts/Reels, 1080x1920 (9:16), 30 fps, H.264 + AAC. Explainers of about 1–2 minutes.
+- **Hook:** first 3–5 s is a graphic, not my face: products on the paper background + one huge red keyword.
+- **Pacing:** tight jump cuts, no pauses or restarts; a visual change every 2–3 s. Alternate normal and ~115% punch-in between jump cuts.
+- **Look:** talking head in natural light; graphics on a flat paper background **#D3D1C9**.
+- **Text:** no full subtitles. Keywords, specs and numbers only, white condensed bold caps on a red bar **#B61E0D**; secondary notes on a yellow pill.
+- **Graphics:** transparent-background cutouts, built up one at a time in sync with the voice; red X for "not this", dashed circle for emphasis, huge faded word behind an object.
+- **Overlays:** product cutout + red label over my chest while I talk about it; split screen (B-roll top, me bottom) for longer sections about another product.
+- **Transitions:** mostly hard cuts; motion-blur whip at section changes; small pop/whoosh SFX on graphics.
+- **Audio:** voice first, normalised to -14 to -16 LUFS; any music far below the voice.
+- **Outro:** 3 s subscribe CTA (channel page + subscribe/like/bell pop-up). No intro bumper.
+- **Thumbnails:** not set yet.
