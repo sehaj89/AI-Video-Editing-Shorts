@@ -41,6 +41,8 @@ This folder is my video editing workspace. Use this file to know where everythin
 
 ## My editing style
 
+**Approved editing profile: `brand-kit/brand-kit.md` ("Paper & Proof" v1.0). It is the source of truth for fonts, colours, captions, pacing, zoom, motion graphics, sound levels and colour grade. Where it is more specific than, or differs from, the lines below, the brand kit wins.** Reusable templates for it are in `engines/remotion/src/brand/`.
+
 **Style references** (read both guides before editing any Short):
 1. `references/style-guide/STYLE_GUIDE.md`: car explainer (`biturbo_mahindra-tuned_reference.mp4`). Source of the graphics look: paper background, cutouts, red labels.
 2. `references/style-guide/STYLE_GUIDE_2_arctic.md`: science storyteller (`refreeze-arctic_reference.mp4`). Source of real B-roll, letterboxed clips, highlighted research screenshots, word-by-word captions.
@@ -49,14 +51,14 @@ Where the two differ, the lines below say what to do (decided: captions = both, 
 
 - **Platforms & formats:** vertical Shorts/Reels, 1080x1920 (9:16), 30 fps, H.264 + AAC. Explainers of about 1–2 minutes.
 - **Hook (choose per video):** suggest one in each project's `brief.md` and say why. Option A (style 1): first 3–5 s is a graphic, not my face: products on the paper background + one huge red keyword. Option B (style 2): open on my face saying the surprising claim, with a 2-line question title at the top in pale-yellow serif **#FBF583**, then real proof footage within 5 s.
-- **Pacing:** tight jump cuts, no pauses or restarts; a visual change every 2–3 s. Alternate normal and ~115% punch-in between jump cuts.
+- **Pacing:** tight jump cuts, no pauses or restarts (any silence over 0.30 s cut to 0.10 s); a visual change every 2–3 s. 1.15× punch-in on keywords, back to 1.0× at the next cut.
 - **Look:** talking head in natural light; graphics on a flat paper background **#D3D1C9**.
-- **Captions (both styles together):** word-by-word captions all the way through (style 2): 1–3 words at a time, small white serif, sentence case, on a rounded semi-transparent dark box (~65% black), centred in the lower third (~75–84% down). **Plus** red labels for specs, numbers and keywords (style 1): white condensed bold caps on a red bar **#B61E0D**, secondary notes on a yellow pill. Keep labels clear of the caption zone (put them higher up).
+- **Captions (both styles together):** word-by-word captions all the way through (style 2): 1–3 words at a time, white serif (Source Serif 4), sentence case, active word in yellow **#FBF583**, on a rounded semi-transparent dark box (~65% black), centred in the lower third (~75–84% down). **Plus** red labels for specs, numbers and keywords (style 1): white condensed bold caps on a red bar **#B61E0D**, secondary notes on a yellow pill. Keep labels clear of the caption zone (put them higher up).
 - **B-roll & proof (from style 2):** real footage and drone shots; landscape clips letterboxed on off-white **#FCFCF7** instead of cropped; simple maps with an animated line; screenshots of sources (articles, papers, spec sheets) as a white card on beige **#EBE7DD** with the key line highlighted; small source credit top-left.
 - **Graphics:** transparent-background cutouts, built up one at a time in sync with the voice; red X for "not this", dashed circle for emphasis, huge faded word behind an object.
 - **Overlays:** product cutout + red label over my chest while I talk about it; split screen (B-roll top, me bottom) for longer sections about another product.
 - **Transitions:** mostly hard cuts; motion-blur whip at section changes; small pop/whoosh SFX on graphics.
-- **Audio:** voice first, normalised to -14 to -16 LUFS; any music far below the voice.
+- **Audio:** voice first, final mix -14 LUFS (true peak -1 dBTP); music bed 22 dB under the voice, ducked 4 dB more while I talk; SFX levels in the brand kit.
 - **Music & SFX source:** **Epidemic Sound first** (my subscription): use tracks and effects from `assets/music/` and `assets/sfx/`. If something is missing, search **Openverse** with `tools/openverse_audio.py` (commercial-use + editable licences only, CC0 preferred), and tell me which files came from there and any credit lines to put in the video description. For music, also give me a few Epidemic Sound search terms as an alternative. **Pick SFX from `assets/sfx/CATALOG.md`** (sound for each moment + levels) and mix them with `skills/add-sfx.md`.
 - **Outro:** 3 s subscribe screen only (channel page + subscribe/like/bell pop-up); no spoken follow line. No intro bumper.
 - **Thumbnails:** not set yet.

@@ -1,7 +1,7 @@
 # Brand kit: "Paper & Proof" editing profile
 
-> **Status: DRAFT, waiting for approval.** Don't use this for edits until it is marked **APPROVED**.
-> Version 0.1 · 2026-12-04 · Visual preview: `brand-kit/preview/brand-kit-preview.png` (made from `preview.html`; grey shapes stand in for a person and a product)
+> **Status: APPROVED** (2026-12-04). This is the house style for every edit.
+> Version 1.0 · 2026-12-04 · Visual preview: `brand-kit/preview/brand-kit-preview.png` (made from `preview.html`; grey shapes stand in for a person and a product)
 
 One house style for vertical explainer Shorts. It blends the two references in `references/style-guide/`:
 the **car explainer** (paper-background graphics, red spec labels, dense sound effects) and the **science
@@ -42,8 +42,8 @@ Sound effects punctuate graphics; music is a quiet bed underneath.
 
 ## 3. Typography hierarchy
 
-All sizes are for a 1080×1920 frame. Fonts are free (Google Fonts). Put the files in `assets/fonts/`
-when you add them; if you choose your own brand fonts later, they replace these one-for-one.
+All sizes are for a 1080×1920 frame. Fonts are free (Google Fonts, SIL Open Font License) and stored in
+`assets/fonts/paper-and-proof/`. If you choose your own brand fonts later, they replace these one-for-one.
 
 | Level | Used for | Font | Size | Weight | Casing | Colour / treatment |
 |---|---|---|---|---|---|---|
@@ -113,7 +113,7 @@ when you add them; if you choose your own brand fonts later, they replace these 
 | **Lower third (NEW)** | Neither reference uses lower thirds, so we use one only to introduce a **guest or a named source**: a beige card (`#EBE7DD`) at y 1180, name in Source Serif 4 SemiBold 44 px, role in Inter 26 px, slides in from the left in 8 frames, holds 2.5 s |
 | Section transition | Motion-blur whip: 6 frames, horizontal |
 
-Build these in **Remotion** or **Hyperframes** (`engines/`), as reusable components.
+Built as reusable Remotion components in `engines/remotion/src/brand/` (demo render: `brand-kit/preview/brand-kit-demo.mp4`). Fonts are in `assets/fonts/paper-and-proof/`.
 
 ---
 
