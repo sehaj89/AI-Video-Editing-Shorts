@@ -1,0 +1,5 @@
+# watch skill: big working files stay out of git (videos can pass GitHub's 100 MB limit)
+references/watch/*/source.*
+references/watch/*/audio.wav
+references/watch/*/frames/
+references/watch/*/pairs/

@@ -15,6 +15,7 @@ This folder is my video editing workspace. Use this file to know where everythin
 | `assets/images/` | Overlays, graphics, stills | |
 | `assets/fonts/` | Font files | |
 | `skills/` | Saved, repeatable editing workflows | Use a matching skill if one exists before improvising. |
+| `.claude/skills/` | Claude skills: `watch` (learn an editing style from a video link or file) and any `style-<name>` skills it creates | When I share a video to learn from, use `watch`. Its SFX search keywords are for Epidemic Sound, not free sources. |
 | `projects/` | One folder per video (`YYYY-MM-DD_short-name/`) | All working files, notes and temp renders go here. |
 | `exports/` | Final renders only | Never overwrite; bump the version. |
 
@@ -55,3 +56,7 @@ Where the two differ, the lines below say what to do (decided: captions = both, 
 - **Music & SFX source:** **Epidemic Sound only** (my subscription). Use tracks and effects from `assets/music/` and `assets/sfx/`; if what a video needs isn't there, give me a short list of what to search for on Epidemic Sound. Don't use music or SFX from other sources. **Pick SFX from `assets/sfx/CATALOG.md`** (sound for each moment + levels) and mix them with `skills/add-sfx.md`.
 - **Outro:** 3 s subscribe screen only (channel page + subscribe/like/bell pop-up); no spoken follow line. No intro bumper.
 - **Thumbnails:** not set yet.
+
+## Learned styles
+
+_Style skills made by `watch` are listed here, one line each: name and when to use it._
