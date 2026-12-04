@@ -1,0 +1,12 @@
+{
+  "name": "hyperframes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "NODE_USE_ENV_PROXY=1 npx --yes hyperframes@0.10.14 preview",
+    "check": "NODE_USE_ENV_PROXY=1 npx --yes hyperframes@0.10.14 check",
+    "render": "NODE_USE_ENV_PROXY=1 npx --yes hyperframes@0.10.14 render",
+    "share": "NODE_USE_ENV_PROXY=1 npx --yes hyperframes@0.10.14 share",
+    "lint": "NODE_USE_ENV_PROXY=1 npx --yes hyperframes@0.10.14 lint ."
+  }
+}

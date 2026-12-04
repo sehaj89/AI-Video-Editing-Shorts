@@ -1,6 +1,6 @@
 # SFX catalog
 
-All from Epidemic Sound (my subscription). Originals are kept as `*_epidemic.mp3`. Files with several sounds in them have been split into single sounds in `one-shots/` (WAV, 48 kHz, with tiny fades so they don't click).
+From Epidemic Sound (my subscription), plus a few free Openverse files (marked `_openverse-*`, credits in `CREDITS.md`). Originals are kept as `*_epidemic.mp3`. Files with several sounds in them have been split into single sounds in `one-shots/` (WAV, 48 kHz, with tiny fades so they don't click).
 
 Peak = loudest point of the file. Use it to judge how much to turn each sound down under the voice.
 
@@ -51,7 +51,7 @@ Peak = loudest point of the file. Use it to judge how much to turn each sound do
 
 ## Still missing (to download from Epidemic Sound)
 
-- **Whoosh / swish** for the motion-blur whip (the bass drop and plate slide stand in for now)
+- ~~Whoosh~~: now `whooshes/whoosh-swipe_openverse-freesound.mp3` (free, CC0, 0.5 s) from Openverse. An Epidemic Sound whoosh would still be welcome.
 - **Short riser** to build up to a reveal
 - **Car sounds:** turbo whistle, engine rev, blow-off valve, exhaust pops
 - **Marker/pen scribble** for the red X and circles (crispbread snap and cheese grating stand in for now)

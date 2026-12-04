@@ -3,3 +3,8 @@ references/watch/*/source.*
 references/watch/*/audio.wav
 references/watch/*/frames/
 references/watch/*/pairs/
+
+# render engines: dependencies, caches and test renders
+node_modules/
+engines/*/out/
+engines/hyperframes/.hyperframes/
