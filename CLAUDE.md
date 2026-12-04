@@ -40,18 +40,18 @@ This folder is my video editing workspace. Use this file to know where everythin
 1. `references/style-guide/STYLE_GUIDE.md`: car explainer (`biturbo_mahindra-tuned_reference.mp4`). Source of the graphics look: paper background, cutouts, red labels.
 2. `references/style-guide/STYLE_GUIDE_2_arctic.md`: science storyteller (`refreeze-arctic_reference.mp4`). Source of real B-roll, letterboxed clips, highlighted research screenshots, word-by-word captions.
 
-Where the two differ (hook, captions, outro), the lines below say which wins. If a line doesn't say, ask me.
+Where the two differ, the lines below say what to do (decided: captions = both, hook = choose per video, outro = subscribe screen). If a line doesn't cover something, ask me.
 
 - **Platforms & formats:** vertical Shorts/Reels, 1080x1920 (9:16), 30 fps, H.264 + AAC. Explainers of about 1–2 minutes.
-- **Hook:** first 3–5 s is a graphic, not my face: products on the paper background + one huge red keyword.
+- **Hook (choose per video):** suggest one in each project's `brief.md` and say why. Option A (style 1): first 3–5 s is a graphic, not my face: products on the paper background + one huge red keyword. Option B (style 2): open on my face saying the surprising claim, with a 2-line question title at the top in pale-yellow serif **#FBF583**, then real proof footage within 5 s.
 - **Pacing:** tight jump cuts, no pauses or restarts; a visual change every 2–3 s. Alternate normal and ~115% punch-in between jump cuts.
 - **Look:** talking head in natural light; graphics on a flat paper background **#D3D1C9**.
-- **Text:** no full subtitles. Keywords, specs and numbers only, white condensed bold caps on a red bar **#B61E0D**; secondary notes on a yellow pill.
+- **Captions (both styles together):** word-by-word captions all the way through (style 2): 1–3 words at a time, small white serif, sentence case, on a rounded semi-transparent dark box (~65% black), centred in the lower third (~75–84% down). **Plus** red labels for specs, numbers and keywords (style 1): white condensed bold caps on a red bar **#B61E0D**, secondary notes on a yellow pill. Keep labels clear of the caption zone (put them higher up).
 - **B-roll & proof (from style 2):** real footage and drone shots; landscape clips letterboxed on off-white **#FCFCF7** instead of cropped; simple maps with an animated line; screenshots of sources (articles, papers, spec sheets) as a white card on beige **#EBE7DD** with the key line highlighted; small source credit top-left.
 - **Graphics:** transparent-background cutouts, built up one at a time in sync with the voice; red X for "not this", dashed circle for emphasis, huge faded word behind an object.
 - **Overlays:** product cutout + red label over my chest while I talk about it; split screen (B-roll top, me bottom) for longer sections about another product.
 - **Transitions:** mostly hard cuts; motion-blur whip at section changes; small pop/whoosh SFX on graphics.
 - **Audio:** voice first, normalised to -14 to -16 LUFS; any music far below the voice.
 - **Music & SFX source:** **Epidemic Sound only** (my subscription). Use tracks and effects from `assets/music/` and `assets/sfx/`; if what a video needs isn't there, give me a short list of what to search for on Epidemic Sound. Don't use music or SFX from other sources. **Pick SFX from `assets/sfx/CATALOG.md`** (sound for each moment + levels) and mix them with `skills/add-sfx.md`.
-- **Outro:** 3 s subscribe CTA (channel page + subscribe/like/bell pop-up). No intro bumper.
+- **Outro:** 3 s subscribe screen only (channel page + subscribe/like/bell pop-up); no spoken follow line. No intro bumper.
 - **Thumbnails:** not set yet.
