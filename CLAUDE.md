@@ -18,6 +18,7 @@ This folder is my video editing workspace. Use this file to know where everythin
 | `.claude/skills/` | Claude skills: `watch` (learn an editing style from a video link or file), any `style-<name>` skills it creates, and the official Remotion (`remotion-*`) and Hyperframes skills | When I share a video to learn from, use `watch`. Its SFX search keywords are for Epidemic Sound first, then Openverse. |
 | `engines/remotion/` | Remotion project (React motion graphics) | Render with `npm run render`, not bare `npx`. |
 | `engines/hyperframes/` | Hyperframes project (HTML + GSAP motion graphics) | Render with `npm run render`. |
+| `environment/` | `setup.sh` (installs everything at session start) and `README.md` (cloud environment settings) | Change installs here and commit. Read the README if a tool or site is blocked. |
 | `tools/` | Toolkit: `README.md` (every tool, version, how to run it) and `openverse_audio.py` (free SFX/music) | Read `tools/README.md` before using a tool. |
 | `projects/` | One folder per video (`YYYY-MM-DD_short-name/`) | All working files, notes and temp renders go here. |
 | `exports/` | Final renders only | Never overwrite; bump the version. |

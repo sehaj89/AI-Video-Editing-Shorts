@@ -11,6 +11,9 @@ Run commands from the repo root unless stated.
 | Remotion | 4.0.548 | React-based motion graphics: labels, cutouts, captions, split screens | `cd engines/remotion && npm run render -- InstallTest out/test.mp4` |
 | Hyperframes | 0.10.14 | HTML + GSAP motion graphics rendered to MP4 | `cd engines/hyperframes && npm run render -- -o out/test.mp4` |
 | Openverse audio | API v1 | Searching and downloading free SFX (Freesound) and music (Jamendo) | `python3 tools/openverse_audio.py search "whoosh" --cc0` |
+| whisper.cpp (Hyperframes extra) | built on first use | Fast transcripts and SRT captions inside Hyperframes | `cd engines/hyperframes && NODE_USE_ENV_PROXY=1 npx --yes hyperframes@0.10.14 transcribe clip.wav --engine whisper --model base.en --to srt -o clip.srt` |
+| Kokoro (Hyperframes extra) | kokoro-onnx | Free local AI voiceover (54 voices, e.g. `am_michael`, `af_heart`) | `cd engines/hyperframes && NODE_USE_ENV_PROXY=1 npx --yes hyperframes@0.10.14 tts "Hello" --voice am_michael -o voice.wav` |
+| MusicGen (Hyperframes extra) | facebook/musicgen-small | Free local AI background music from a text prompt (slow on CPU: ~45 s for 5 s of music) | used by the `media-use` skill; see `.claude/skills/media-use/audio/references/bgm.md` |
 
 ## Network note (cloud sessions)
 
@@ -18,10 +21,9 @@ Node tools in this environment only reach the internet when `NODE_USE_ENV_PROXY=
 The `npm run` scripts in `engines/remotion` and `engines/hyperframes` already set it. If you run
 `npx remotion ...` or `npx hyperframes ...` directly, prefix it: `NODE_USE_ENV_PROXY=1 npx ...`.
 
-The cloud environment **ai-video-editing-shorts** allows the hosts these tools need
-(Whisper models, Remotion's browser, Openverse, Freesound, Jamendo, Wikimedia) and installs
-yt-dlp, Whisper and Remotion's packages at the start of each session.
-YouTube is **not** allowed yet (see the main `CLAUDE.md`).
+The cloud environment **ai-video-editing-shorts** has full internet access and runs
+`environment/setup.sh` at the start of each session (see `environment/README.md`).
+YouTube is reachable but refuses downloads to cloud servers: upload the video file instead.
 
 ## Captions (Whisper + FFmpeg)
 
