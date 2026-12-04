@@ -47,6 +47,6 @@ This folder is my video editing workspace. Use this file to know where everythin
 - **Overlays:** product cutout + red label over my chest while I talk about it; split screen (B-roll top, me bottom) for longer sections about another product.
 - **Transitions:** mostly hard cuts; motion-blur whip at section changes; small pop/whoosh SFX on graphics.
 - **Audio:** voice first, normalised to -14 to -16 LUFS; any music far below the voice.
-- **Music & SFX source:** **Epidemic Sound only** (my subscription). Use tracks and effects from `assets/music/` and `assets/sfx/`; if what a video needs isn't there, give me a short list of what to search for on Epidemic Sound. Don't use music or SFX from other sources.
+- **Music & SFX source:** **Epidemic Sound only** (my subscription). Use tracks and effects from `assets/music/` and `assets/sfx/`; if what a video needs isn't there, give me a short list of what to search for on Epidemic Sound. Don't use music or SFX from other sources. **Pick SFX from `assets/sfx/CATALOG.md`** (sound for each moment + levels) and mix them with `skills/add-sfx.md`.
 - **Outro:** 3 s subscribe CTA (channel page + subscribe/like/bell pop-up). No intro bumper.
 - **Thumbnails:** not set yet.
