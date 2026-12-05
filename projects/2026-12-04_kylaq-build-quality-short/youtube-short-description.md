@@ -41,8 +41,10 @@ Music: "Ambient Voyager" by Zeropage, licensed under CC BY 3.0 (https://creative
 
 The music credit line is required by the track's CC BY 3.0 licence.
 
-## Tags (YouTube Studio → Tags, under 500 characters)
+## Tags (YouTube Studio → Tags; 347 of 500 by YouTube's count)
 
 ```
-Skoda Kylaq, Kylaq build quality, Kylaq review, Skoda Kylaq review, Kylaq safety, Kylaq Bharat NCAP, Kylaq 5 star, Kylaq airbags, Kylaq steering, Kylaq interior, Kylaq spare wheel, Kylaq owner review, Skoda build quality, German build quality, compact SUV India, best compact SUV 2026, safest car under 10 lakh, laser cut roof, panel gaps, car build quality test, Kylaq Signature Plus, Skoda Kylaq 1.0 TSI, Kylaq vs Nexon, Kylaq vs Brezza, Kylaq kaisi hai, car review India
+Skoda Kylaq, Kylaq, Kylaq build quality, Kylaq review, Kylaq safety, Kylaq Bharat NCAP, Kylaq airbags, Kylaq steering, Kylaq interior, Kylaq spare wheel, Kylaq owner review, Skoda build quality, compact SUV India, safest SUV India, laser cut roof, panel gaps, build quality test, Kylaq 1.0 TSI, Kylaq kaisi hai, car review India
 ```
+
+YouTube counts a tag with spaces as if it were in quotes (+2 characters each), so the limit is reached sooner than the typed length suggests. Paste the whole line into the Tags box at once; YouTube splits it at the commas.

@@ -38,8 +38,10 @@ Music: "Ambient Voyager" by Zeropage, licensed under CC BY 3.0 (https://creative
 The credits block is required: the music licence (CC BY 3.0) needs the credit line, and the car images and
 footage are credited to their official sources.
 
-## Tags (YouTube Studio → Tags, under 500 characters)
+## Tags (YouTube Studio → Tags; 299 of 500 by YouTube's count)
 
 ```
-Skoda Kylaq, Kylaq E20, Kylaq E25, VW Virtus facelift, Virtus E25, Virtus facelift 2026, E20 vs E25, E25 petrol, E20 petrol, ethanol blended petrol, ethanol petrol India, material compliant, E25 compliant cars, Skoda Slavia E20, Skoda Kushaq, VW Taigun, TSI engine, 1.0 TSI, 1.5 TSI, MQB A0 IN, Chakan plant, E20 petrol side effects, E20 petrol mileage, ethanol fuel engine damage, Skoda owners, Kylaq owner review, E20 kya hai, E20 petrol se nuksan, car news India, auto news India
+Skoda Kylaq, Kylaq E20, VW Virtus facelift, Virtus E25, E20 vs E25, E25 petrol, E20 petrol, ethanol petrol India, material compliant, Skoda Slavia, Skoda Kushaq, VW Taigun, TSI engine, E20 side effects, E20 mileage, Skoda owners, E20 kya hai, E20 petrol se nuksan, car news India
 ```
+
+YouTube counts a tag with spaces as if it were in quotes (+2 characters each), so the limit is reached sooner than the typed length suggests. Paste the whole line into the Tags box at once; YouTube splits it at the commas.
