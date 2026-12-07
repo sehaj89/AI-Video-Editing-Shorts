@@ -4,7 +4,7 @@
 |---|---|
 | Idea | #11 from the Skoda/VW Shorts list: twins on paper, so what actually decides the pick |
 | Platform | YouTube Shorts (also fits Reels) · 1080×1920 · 30 fps · H.264 + AAC |
-| Target length | ~65–70 s talk + 3 s subscribe screen |
+| Target length | ~65–72 s talk + 3 s subscribe screen |
 | Audience | Mid-size sedan buyers (₹10–19 lakh) choosing between the two, plus Skoda/VW owners who follow the channel |
 | Goal | Show in 20 s what is identical, in 20 s what is different, then give a clear "agar X to Y" answer |
 | Captions | Roman Hinglish, word by word (brand kit) |

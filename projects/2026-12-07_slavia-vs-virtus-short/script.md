@@ -1,5 +1,5 @@
 # Slavia ya Virtus: kaunsi lo?
-Short · Hook B (face + question title) · Target: ~65 s talk + 3 s subscribe screen · ~237 spoken words incl. numbers, ≈1:12 talk
+Short · Hook B (face + question title) · Target: ~65–72 s talk + 3 s subscribe screen · ~237 spoken words incl. numbers, ≈1:12 talk
 
 **Title options**
 1. Slavia Ya Virtus? Ek Hi Gaadi… Phir Farak KYA Hai? 🤔
